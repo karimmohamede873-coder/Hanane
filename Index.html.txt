@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Hanane ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: white;
+            text-align: center;
+        }
+
+        .box {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 30px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 400px;
+        }
+
+        input {
+            padding: 10px;
+            width: 80%;
+            border-radius: 10px;
+            border: none;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .error {
+            color: #ffd1d1;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box" id="login">
+    <h1>🔐 Accès privé</h1>
+    <p>Entre le code secret</p>
+    <input type="password" id="code" placeholder="Code secret">
+    <br>
+    <button onclick="verifier()">Se connecter</button>
+    <p class="error" id="error"></p>
+</div>
+
+<div class="box" id="message" style="display:none;">
+    <h1>Hanane ❤️</h1>
+    <h2>Je t’aime</h2>
+    <p>
+        Hanane,<br><br>
+        Je te demande pardon pour les mots que je t’ai dits.<br>
+        Ils ne reflètent pas ce que je ressens réellement.<br><br>
+        Tu es la meilleure personne que je puisse avoir dans ma vie.<br>
+        Je tiens à toi plus que tout et j’aimerais, si tu me le permets,
+        finir notre vie ensemble.<br><br>
+        Je t’aime sincèrement.
+    </p>
+</div>
+
+<script>
+    function verifier() {
+        const bonCode = "hanane2024"; // ← change le code ici
+        const entree = document.getElementById("code").value;
+
+        if (entree === bonCode) {
+            document.getElementById("login").style.display = "none";
+            document.getElementById("message").style.display = "block";
+        } else {
+            document.getElementById("error").innerText = "Code incorrect 💔";
+        }
+    }
+</script>
+
+</body>
+</html>
